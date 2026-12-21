@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Host &amp; IP Checker for check-host.net — Chrome &amp; Firefox</title>
+  <meta name="description" content="Unofficial compact check-host.net client for Chrome and Firefox: IP geolocation, whois, Ping, HTTP, TCP, UDP, and DNS from 61 nodes worldwide." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="./">
+        <img src="assets/logo.png" alt="Host &amp; IP Checker logo" />
+        <span>Host &amp; IP Checker</span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-link hide-sm" href="privacy.html" data-i18n="navPrivacy">Политика</a>
+        <a class="nav-link hide-sm" id="navGithub" href="https://github.com/Sys64Dev/check-host-extension" target="_blank" rel="noopener noreferrer" data-i18n="navGithub">GitHub</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button class="lang-btn active" type="button" data-lang="ru">RU</button>
+          <button class="lang-btn" type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="download">
+        <img class="hero-logo" src="assets/logo.png" alt="Host &amp; IP Checker" />
+        <div class="badge">
+          <span class="badge-dot" aria-hidden="true"></span>
+          <span data-i18n="badge">Неофициальное расширение для Chrome и Firefox</span>
+        </div>
+        <h1>
+          <span data-i18n="heroTitlePrefix">Host &amp; IP Checker для </span><span class="grad-text">check-host.net</span>
+        </h1>
+        <p class="hero-sub" data-i18n="heroSub">
+          Компактный клиент check-host.net в одном окне браузера: IP-геолокация, whois, Ping, HTTP, TCP, UDP и DNS с 61 сервера по всему миру.
+        </p>
+
+        <div class="actions">
+          <a id="btnChrome" class="btn btn-primary" href="#download" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 0 0-8.66 5l3.9 6.76A4.5 4.5 0 0 1 12 7.5h8.93A10 10 0 0 0 12 2Zm-9.46 6.8a10 10 0 0 0 8.21 13.12l3.89-6.73A4.5 4.5 0 0 1 7.6 12.6L2.54 8.8ZM12 9.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5Zm4.17 0a4.5 4.5 0 0 1-1.67 6.13l-2.37 4.11A10 10 0 0 0 22 12c0-.87-.11-1.71-.32-2.5h-5.51Z"/>
+            </svg>
+            <span data-i18n="btnChrome">Скачать для Chrome</span>
+          </a>
+
+          <a id="btnFirefox" class="btn btn-firefox" href="https://addons.mozilla.org/ru/firefox/addon/check-host-net-unofficial/" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 1 0 9.65 12.62 6.5 6.5 0 0 1-6.15 2.88 5.5 5.5 0 0 1-5.2-7.24c.42-1.26 1.56-2.16 2.88-2.26.4-.03.78.02 1.15.13A5.8 5.8 0 0 0 12 2Zm3.9 4.2a4.6 4.6 0 0 1 3.74 4.17 4.4 4.4 0 0 0-2.66-2.8c-.4-.16-.83-.27-1.28-.33a4.3 4.3 0 0 1 .2-1.04Z"/>
+            </svg>
+            <span data-i18n="btnFirefox">Скачать для Firefox</span>
+          </a>
+
+          <a id="btnGithub" class="btn" href="https://github.com/Sys64Dev/check-host-extension" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+            </svg>
+            <span data-i18n="btnGithub">GitHub (исходники)</span>
+          </a>
+        </div>
+
+        <p id="btnNote" class="btn-note" data-i18n="btnNoteReady">Бесплатно, без рекламы, аналитики и сторонних трекеров.</p>
+      </section>
+
+      <section class="preview-card" aria-label="Screenshots">
+        <div class="preview-tabs" role="tablist">
+          <button class="tab-btn active" type="button" data-src="assets/preview-info.png" data-i18n="tabInfo">Инфо</button>
+          <button class="tab-btn" type="button" data-src="assets/preview-ping.png" data-i18n="tabPing">Ping (61 узел)</button>
+          <button class="tab-btn" type="button" data-src="assets/preview-node.png" data-i18n="tabNode">Карточка узла</button>
+          <button class="tab-btn" type="button" data-src="assets/preview-http.png" data-i18n="tabHttp">HTTP</button>
+          <button class="tab-btn" type="button" data-src="assets/preview-light.png" data-i18n="tabLight">Светлая тема (EN)</button>
+        </div>
+        <div class="preview-frame">
+          <img id="previewImg" src="assets/preview-info.png" alt="Host &amp; IP Checker preview" />
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title" data-i18n="featuresTitle">Что умеет</h2>
+        <div class="grid">
+          <div class="card">
+            <h3 data-i18n="f1Title">Открытие в один клик</h3>
+            <p data-i18n="f1Text">Нажмите на иконку расширения — домен активной вкладки подставится сам и сразу загрузит Инфо.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="f2Title">61 узел по всему миру</h3>
+            <p data-i18n="f2Text">Ping, HTTP, TCP-порт, UDP-порт и DNS с флагами, сортировкой по столбцам и постоянной ссылкой на отчёт.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="f3Title">Все базы геолокации</h3>
+            <p data-i18n="f3Text">DB-IP, IPGeolocation, MaxMind, IPInfo, CloudFlare CDN, кнопка whois и ссылки BGP.tools / HE.net / PeeringDB.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="f4Title">Виджет «Ваш IP»</h3>
+            <p data-i18n="f4Text">Показывает ваш IP и страну; значок глаза скрывает адрес от лишних глаз, клик запускает Инфо.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="f5Title">Темы и языки</h3>
+            <p data-i18n="f5Text">Светлая и тёмная тема, русский и английский интерфейс. Настройки сохраняются локально.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="f6Title">Без трекеров и рекламы</h3>
+            <p data-i18n="f6Text">Только прямые запросы на check-host.net. Открытый исходный код, без сборщиков и скрытой аналитики.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-strip">
+        <div>
+          <h3 data-i18n="privTitle">Прозрачная работа с данными</h3>
+          <p data-i18n="privText">При открытии окна домен активной вкладки (только имя хоста, без путей и содержимого страниц) отправляется на check-host.net для выполнения проверки. Разработчик ничего не собирает и не хранит.</p>
+        </div>
+        <div class="privacy-links">
+          <a class="link-pill" href="privacy.html" data-i18n="privEn">Privacy Policy (EN)</a>
+          <a class="link-pill" href="privacy-ru.html" data-i18n="privRu">Политика (RU)</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div data-i18n="footerDisclaimer">Неофициальный клиент check-host.net. Не связан с администрацией check-host.net и не одобрен ею.</div>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy (EN)</a>
+        <a href="privacy-ru.html">Политика (RU)</a>
+        <a id="footerGithub" href="https://github.com/Sys64Dev/check-host-extension" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:ppasovic567@gmail.com">ppasovic567@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="site.js"></script>
+</body>
+</html>
