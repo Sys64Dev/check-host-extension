@@ -86,15 +86,3 @@ powershell -ExecutionPolicy Bypass -File chrome-store\build-chrome-zip.ps1
 ## Контакт
 
 Вопросы и предложения: `ppasovic567@gmail.com`
-
-## Включение GitHub Pages
-
-После загрузки репозитория на GitHub:
-
-1. Откройте **Settings → Pages**.
-2. В разделе **Build and deployment** выберите **GitHub Actions** (сработает `.github/workflows/pages.yml`) либо **Deploy from a branch** → `main` / `/docs`.
-3. Готовые адреса:
-   - Главная страница: `https://sys64dev.github.io/check-host-extension/`
-   - Privacy Policy URL для Chrome Web Store: `https://sys64dev.github.io/check-host-extension/privacy.html`
-   - Политика (RU): `https://sys64dev.github.io/check-host-extension/privacy-ru.html`
-4. После одобрения расширения в Chrome Web Store и Firefox AMO впишите ссылки в `SITE_LINKS` в начале файла `docs/site.js`.
