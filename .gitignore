@@ -1,0 +1,13 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Build artifacts & dependencies
+node_modules/
+web-ext-artifacts/
+*.crx
+*.pem
