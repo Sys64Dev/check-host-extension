@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru" class="dark:bg-neutral-900 dark:text-gray-300">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light dark" />
+  <title>Check-host.net</title>
+  <link rel="stylesheet" href="css/site.css" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container w-full max-w-5xl mx-auto pt-1">
+
+    <!-- Your IP bar (same widget as on check-host.net) -->
+    <div id="youripd" class="gap-1.5 sm:gap-0 flex sm:flex-row flex-col justify-items-end text-sm leading-relaxed mb-1 md:mb-2 rounded">
+      <div id="insideyourip" class="flex-auto rounded sm:rounded-none sm:rounded-l overflow-hidden whitespace-nowrap text-ellipsis rounded-r sm:rounded-none">
+        <span class="text-base">Loading IP address geographic location...</span>
+      </div>
+      <div> </div>
+    </div>
+
+    <div class="flex bg-gray-200 dark:bg-zinc-700 pt-1 rounded-t"></div>
+
+    <!-- Header: logo + host input + action buttons + theme/lang toggles -->
+    <div id="tools" class="flex flex-row bg-gray-50 border-x border-gray-200 dark:border-zinc-700 dark:bg-zinc-800">
+      <div id="logo" class="basis-3/12 xs:basis-2/12 pt-3 pl-1 xs:pl-3 sm:pl-3 md:pl-6 pr-1 md:pr-0">
+        <div class="float-right md:float-none mr-1 xs:mr-2 sm:mr-2 md:mr-0">
+          <a id="logoLink" href="https://check-host.net/" target="_blank" rel="noopener noreferrer" title="Check-Host.net (unofficial client)">
+            <img class="max-h-8 min-h-8 md:min-h-16 md:max-h-16 block dark:hidden" src="images/mainlogo.png" alt="Check-host.net" />
+            <img class="max-h-8 min-h-8 md:min-h-16 md:max-h-16 hidden dark:block" src="images/mainlogo-dark.png" alt="Check-host.net" />
+          </a>
+        </div>
+      </div>
+
+      <div class="basis-7/12 xs:basis-8/12 text-left">
+        <form id="checkform" action="" class="pt-1" autocomplete="off">
+          <div class="field mt-2 mb-2 xs:mb-3">
+            <input class="w-full py-0.5 px-2 rounded bg-white dark:bg-zinc-700 border border-gray-400 dark:border-zinc-600 text-lg focus:border-gray-500 dark:focus:border-zinc-500 focus:outline-none"
+                   type="search" name="host" id="hostip" value="" autofocus spellcheck="false"
+                   placeholder="Hostname or IP address" />
+          </div>
+          <div class="buttons-old grid grid-flow-col auto-cols-max sm:grid-rows-1 grid-rows-2 gap-x-2 xs:gap-x-4 gap-y-2 mb-2">
+            <div><input class="w-full action_btn" type="button" name="info" value="Info" /></div>
+            <div><input class="w-full action_btn" type="button" name="ping" value="Ping" /></div>
+            <div><input class="w-full action_btn" type="button" name="http" value="HTTP" /></div>
+            <div><input class="w-full action_btn" type="button" name="tcp" value="TCP port" /></div>
+            <div><input class="w-full action_btn" type="button" name="udp" value="UDP port" /></div>
+            <div><input class="w-full action_btn" type="button" name="dns" value="DNS" /></div>
+          </div>
+        </form>
+      </div>
+
+      <div class="basis-2/12 flex flex-col items-end justify-start space-y-2 pr-1">
+        <div class="pt-1">
+          <button id="themeDarkBtn" type="button" aria-label="Dark" title="Switch to Dark theme"
+                  class="transition cursor-pointer block dark:hidden flex items-center justify-center w-5 h-5 rounded-full hover:bg-zinc-200">
+            <img class="w-5 h-5 opacity-75" src="images/dark.svg" alt="" />
+          </button>
+          <button id="themeLightBtn" type="button" aria-label="Light" title="Switch to Light theme"
+                  class="transition cursor-pointer hidden dark:block flex items-center justify-center w-5 h-5 rounded-full hover:dark:bg-zinc-700">
+            <img class="dark:invert w-5 h-5 opacity-75" src="images/light.svg" alt="" />
+          </button>
+        </div>
+        <div class="w-5 hover:bg-gray-200 dark:hover:bg-zinc-700 rounded">
+          <div>
+            <a id="langLink" href="#" title="Change website language"><img class="w-5 h-5 dark:invert opacity-75" src="images/lang.svg" alt="" /></a>
+          </div>
+          <div class="flex items-center justify-center opacity-85">
+            <a id="langFlagLink" href="#" title="Русская версия" class="transition flex items-center justify-center w-4 h-4 rounded-full"><img id="langFlagImg" class="w-3" src="images/ru-lang.svg" alt="" /></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex bg-gray-200 dark:bg-zinc-700 pt-1 mb-2 rounded-b"></div>
+
+    <!-- Title bar (same as the h1 bar on check-host.net pages) -->
+    <div class="flex items-center justify-center border-x border-t border-gray-200 bg-gray-100 dark:border-zinc-700 dark:bg-zinc-700 rounded-t">
+      <div class="justify-center">
+        <h1 class="px-2" id="pageTitle">About <div class="inline-block"><span class="break-all bg-neutral-200 dark:bg-zinc-600 px-1">check-host.net</span></div></h1>
+      </div>
+    </div>
+
+    <!-- Content (report / IP info / about) -->
+    <div id="content2" class="py-2.5 bg-gray-light dark:bg-zinc-800 border-x border-gray-200 dark:border-zinc-700 text-sm">
+      <div class="pl-3.5 pr-3.5 text-left">
+        <div id="report"></div>
+      </div>
+    </div>
+
+    <div class="flex bg-gray-200 dark:bg-zinc-700 pt-1 mb-1 rounded-b"></div>
+    <div id="privacyNotice" role="note">Active tab domain or entered host is sent to check-host.net. Unofficial client.</div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
