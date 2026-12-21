@@ -1,0 +1,42 @@
+{
+  "manifest_version": 2,
+  "name": "Check-host.net",
+  "short_name": "Check-Host",
+  "version": "1.0.2",
+  "description": "Неофициальный клиент Check-Host.net для Firefox: домен активной вкладки или введённый адрес отправляется на check-host.net (IP info, Ping, HTTP, TCP, UDP, DNS).",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "browser_action": {
+    "default_title": "Check-host.net — неофициальный клиент",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "browser_style": false
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "https://check-host.net/*"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "cheack-host@local.addon",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["browsingActivity"]
+      }
+    }
+  }
+}
