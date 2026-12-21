@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Privacy Policy — Host &amp; IP Checker for check-host.net</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="./">
+        <img src="assets/logo.png" alt="Host &amp; IP Checker logo" />
+        <span>Host &amp; IP Checker</span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-link" href="./">Home</a>
+        <a class="nav-link" href="privacy-ru.html">RU</a>
+      </div>
+    </header>
+
+    <main class="doc">
+      <h1>Privacy Policy — Host &amp; IP Checker for check-host.net</h1>
+      <p class="meta">Effective date: December 21, 2026</p>
+
+      <p>Host &amp; IP Checker for check-host.net (Firefox listing: Check-host.net) is an unofficial browser extension for the check-host.net service. It is not affiliated with, sponsored by, or endorsed by check-host.net. All website, IP, and network check data is provided by check-host.net.</p>
+
+      <h2>1. What the developer does NOT do</h2>
+      <ul>
+        <li>Does not collect, receive, or store users' personal data.</li>
+        <li>Does not use analytics, counters, ads, trackers, or identifiers.</li>
+        <li>Does not sell or transfer data to third parties or data brokers.</li>
+        <li>Has no servers of its own: all network requests go strictly to <code>https://check-host.net</code>.</li>
+      </ul>
+
+      <h2>2. What is sent to check-host.net and why</h2>
+      <p>To perform network diagnostics, the extension contacts check-host.net over HTTPS:</p>
+      <table>
+        <thead>
+          <tr><th>When</th><th>What is sent</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>You click the extension toolbar icon</td>
+            <td>The active tab's hostname (domain only)</td>
+            <td>Immediately display IP geolocation, whois button, and BGP/DNS links</td>
+          </tr>
+          <tr>
+            <td>You run a check (Info, Ping, HTTP, TCP, UDP, DNS)</td>
+            <td>The hostname or IP you entered and the check type</td>
+            <td>Execute the requested check and return results</td>
+          </tr>
+          <tr>
+            <td>You click “Retrieve whois data”</td>
+            <td>The hostname or IP you entered</td>
+            <td>Fetch whois details</td>
+          </tr>
+          <tr>
+            <td>The extension popup opens</td>
+            <td>Standard HTTPS request to check-host.net</td>
+            <td>Display your IP and country in the “Your IP” widget</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>As with any website request, check-host.net receives your IP address and standard HTTP request headers (such as User-Agent). Processing on check-host.net is governed by check-host.net's own privacy policy.</p>
+      <p>Only the active tab's domain (hostname) is read. Page content, URL paths, query parameters, cookies, passwords, and form data are never read or transmitted.</p>
+
+      <h2>3. What is stored locally</h2>
+      <p>Local browser storage (<code>chrome.storage.local</code> / <code>browser.storage.local</code>) keeps UI preferences only:</p>
+      <ul>
+        <li>Selected theme (dark/light)</li>
+        <li>Selected language (English/Russian)</li>
+        <li>IP masking flag for the “Your IP” widget</li>
+        <li>Last checked hostname (fallback when the active tab has no http/https domain)</li>
+      </ul>
+      <p>These values never leave your browser and are deleted when the extension is removed.</p>
+
+      <h2>4. Consent and control</h2>
+      <p>The active tab's domain is transmitted only after you click the extension's toolbar button (or run a check manually). The popup shows a persistent notice stating that the domain or entered host is sent to check-host.net.</p>
+
+      <h2>5. Contact</h2>
+      <p>Privacy questions: <a href="mailto:ppasovic567@gmail.com">ppasovic567@gmail.com</a></p>
+    </main>
+
+    <footer class="footer">
+      <div>Unofficial client for check-host.net. Not affiliated with or endorsed by check-host.net.</div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="privacy-ru.html">Политика (RU)</a>
+        <a href="mailto:ppasovic567@gmail.com">ppasovic567@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
