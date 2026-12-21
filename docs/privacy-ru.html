@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark" />
+  <title>Политика конфиденциальности — Check-host.net / Host &amp; IP Checker</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="./">
+        <img src="assets/logo.png" alt="Host &amp; IP Checker logo" />
+        <span>Host &amp; IP Checker</span>
+      </a>
+      <div class="nav-right">
+        <a class="nav-link" href="./">Главная</a>
+        <a class="nav-link" href="privacy.html">EN</a>
+      </div>
+    </header>
+
+    <main class="doc">
+      <h1>Политика конфиденциальности — Check-host.net / Host &amp; IP Checker</h1>
+      <p class="meta">Дата вступления в силу: 21 декабря 2026 г.</p>
+
+      <p>Расширение Check-host.net (для Chrome: Host &amp; IP Checker for check-host.net) — неофициальный клиент сервиса check-host.net. Расширение не связано с администрацией check-host.net и не одобрено ею. Все данные о сайтах, IP-адресах и результатах проверок предоставляются сервисом check-host.net.</p>
+
+      <h2>1. Что разработчик НЕ делает</h2>
+      <ul>
+        <li>Не собирает, не получает и не хранит персональные данные пользователей.</li>
+        <li>Не использует аналитику, счётчики, рекламу, трекеры и идентификаторы.</li>
+        <li>Не продаёт и не передаёт данные третьим лицам.</li>
+        <li>Не имеет собственных серверов: все сетевые запросы идут строго на <code>https://check-host.net</code>.</li>
+      </ul>
+
+      <h2>2. Какие данные передаются на check-host.net и зачем</h2>
+      <p>Чтобы расширение работало, оно обращается к сервису check-host.net по защищённому соединению HTTPS:</p>
+      <table>
+        <thead>
+          <tr><th>Когда</th><th>Что отправляется</th><th>Зачем</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Вы нажимаете на иконку расширения</td>
+            <td>Домен (имя хоста) активной вкладки</td>
+            <td>Чтобы сразу показать информацию о сайте: геолокацию IP, whois, BGP/DNS-ссылки</td>
+          </tr>
+          <tr>
+            <td>Вы запускаете проверку (Инфо, Ping, HTTP, TCP, UDP, DNS)</td>
+            <td>Введённый вами адрес (домен или IP) и тип проверки</td>
+            <td>Чтобы сервис выполнил проверку и вернул результат</td>
+          </tr>
+          <tr>
+            <td>Вы нажимаете «Получить данные whois»</td>
+            <td>Введённый вами адрес</td>
+            <td>Чтобы получить whois-данные</td>
+          </tr>
+          <tr>
+            <td>Открытие окна расширения</td>
+            <td>Обычный HTTPS-запрос к check-host.net</td>
+            <td>Чтобы показать ваш IP и страну в виджете «Ваш IP»</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>При любом сетевом запросе на check-host.net сервис, как и любой сайт, видит ваш IP-адрес и стандартные технические заголовки запроса (например, User-Agent). Обработка данных на стороне check-host.net регулируется его собственной политикой конфиденциальности.</p>
+      <p>Из активной вкладки читается только домен (имя хоста). Содержимое страниц, пути URL, параметры запроса, куки, пароли и данные форм не читаются и не передаются.</p>
+
+      <h2>3. Что хранится локально в браузере</h2>
+      <p>Локальное хранилище браузера (<code>browser.storage.local</code> / <code>chrome.storage.local</code>) содержит только настройки интерфейса:</p>
+      <ul>
+        <li>выбранную тему (тёмная/светлая);</li>
+        <li>выбранный язык (русский/английский);</li>
+        <li>флаг маскировки IP в виджете «Ваш IP»;</li>
+        <li>последний проверенный адрес (если на активной вкладке нет http/https-домена).</li>
+      </ul>
+      <p>Эти данные не покидают ваш браузер и удаляются вместе с расширением.</p>
+
+      <h2>4. Согласие и контроль</h2>
+      <p>Передача домена активной вкладки на check-host.net происходит только после нажатия на иконку расширения (или запуска проверки вручную). В нижней части окна расширения постоянно отображается уведомление о передаче домена.</p>
+
+      <h2>5. Контакт</h2>
+      <p>По вопросам конфиденциальности: <a href="mailto:ppasovic567@gmail.com">ppasovic567@gmail.com</a></p>
+    </main>
+
+    <footer class="footer">
+      <div>Неофициальный клиент check-host.net. Не связан с администрацией check-host.net и не одобрен ею.</div>
+      <div class="footer-links">
+        <a href="./">Главная</a>
+        <a href="privacy.html">Privacy Policy (EN)</a>
+        <a href="mailto:ppasovic567@gmail.com">ppasovic567@gmail.com</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
